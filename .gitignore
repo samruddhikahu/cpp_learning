@@ -1,0 +1,12 @@
+# Build artifacts & compiled binaries
+build/
+out/
+*.o
+*.obj
+*.out
+*.exe
+*.dSYM/
+
+# macOS & editor files
+.DS_Store
+.vscode/
